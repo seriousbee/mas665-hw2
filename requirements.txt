@@ -1,0 +1,4 @@
+nanda-agent
+crewai
+crewai-tools
+langchain-anthropic
